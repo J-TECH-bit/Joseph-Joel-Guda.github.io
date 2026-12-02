@@ -1,0 +1,483 @@
+
+/* =================================
+   JOSEPH JOEL GUDA
+   PROFESSIONAL PORTFOLIO
+   ================================= */
+
+/* 1. Colour system */
+:root {
+    --navy: #142D4E;
+    --blue: #2878B5;
+    --white: #FFFFFF;
+    --light: #EAF0F6;
+    --dark: #172536;
+    --grey: #64748B;
+}
+
+/* 2. General settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.7;
+}
+
+/* 3. Navigation */
+header {
+    background: var(--white);
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #E5EAF0;
+}
+
+.logo {
+    color: var(--navy);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    margin-left: 25px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+/* 4. Hero section */
+.hero {
+    min-height: 85vh;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #FFFFFF 60%, #EAF0F6 100%);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-tag {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    color: var(--navy);
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: var(--grey);
+    font-size: 18px;
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+/* 5. Buttons */
+.btn {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--white);
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--blue);
+    transform: translateY(-3px);
+}
+
+/* 6. General sections */
+section {
+    padding: 85px 8%;
+}
+
+.section-title {
+    color: var(--navy);
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    color: var(--grey);
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+/* 7. Responsive design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 70px 8%;
+    }
+}
+
+/* EXPERTISE CARDS */
+.expertise-grid,
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.expertise-card,
+.project-card {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #E1E8F0;
+    box-shadow: 0 8px 25px rgba(20, 45, 78, 0.06);
+    transition: 0.3s;
+}
+
+.expertise-card:hover,
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(20, 45, 78, 0.12);
+}
+
+.expertise-card h3,
+.project-card h3 {
+    color: #142D4E;
+    margin-bottom: 12px;
+}
+
+.expertise-card p,
+.project-card p {
+    color: #64748B;
+    font-size: 15px;
+}
+
+.project-card span {
+    color: #2878B5;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* PREMIUM HERO DESIGN */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+    min-height: 85vh;
+    padding: 90px 8%;
+    background: linear-gradient(120deg, #FFFFFF 60%, #EAF0F6);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.highlight {
+    color: #2878B5;
+}
+
+.hero-role {
+    font-size: 18px;
+    color: #64748B;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 13px 27px;
+    border: 1px solid #142D4E;
+    border-radius: 5px;
+    color: #142D4E;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: #142D4E;
+    color: white;
+}
+
+.hero-image {
+    position: relative;
+    max-width: 390px;
+    justify-self: center;
+}
+
+
+.hero-image {
+    position: relative;
+    width: 100%;
+    max-width: 390px;
+    justify-self: center;
+    padding: 8px;
+    background: #FFFFFF;
+    border: 1px solid #E1E8F0;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(20, 45, 78, 0.13);
+    overflow: hidden;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 12px;
+    image-rendering: auto;
+}
+
+
+.image-caption {
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+    right: 18px;
+    background: rgba(20, 45, 78, 0.94);
+    color: white;
+    padding: 15px;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+}
+
+.image-caption span {
+    color: #DCE7F5;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 65px 8%;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .hero-image img {
+        height: 400px;
+    }
+}
+/* PROFESSIONAL STATISTICS SECTION */
+
+.stats-section {
+    background: #142D4E;
+    padding: 55px 8%;
+}
+
+.stats-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+.stat-box {
+    padding: 20px 10px;
+    border-right: 1px solid rgba(255,255,255,0.2);
+}
+
+.stat-box:last-child {
+    border-right: none;
+}
+
+.stat-box h2 {
+    color: #FFFFFF;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.stat-box p {
+    color: #D5E1EF;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-box:nth-child(2) {
+        border-right: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-box {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+}
+/* PREMIUM ABOUT SECTION */
+
+#about {
+    background: #F4F7FB;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+#about h2 {
+    color: #142D4E;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+#about p {
+    max-width: 850px;
+    margin: 0 auto;
+    color: #526174;
+    font-size: 17px;
+    line-height: 1.9;
+    text-align: center;
+}
+
+/* PREMIUM PROFESSIONAL EXPERTISE */
+
+.expertise-section {
+    background: #F4F7FB;
+    padding: 90px 8%;
+}
+
+.expertise-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.expertise-section .section-title {
+    text-align: center;
+    color: #142D4E;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.expertise-section .section-intro {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+    color: #64748B;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.expertise-card {
+    background: #FFFFFF;
+    padding: 35px 28px;
+    border-radius: 14px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 8px 25px rgba(20, 45, 78, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.expertise-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(20, 45, 78, 0.12);
+}
+
+.expertise-number {
+    display: inline-block;
+    color: #2878B5;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.expertise-card h3 {
+    color: #142D4E;
+    font-size: 20px;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.expertise-card p {
+    color: #64748B;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+    .expertise-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .expertise-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .expertise-section {
+        padding: 65px 6%;
+    }
+}
